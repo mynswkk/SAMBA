@@ -25,7 +25,7 @@ Thank you for your attention and interest in this work. Feel free to **Star** th
 
 ## 🔥 Update
 
-- **2026.06.30**: The paper is submitted to arXiv. Official public release coming soon.
+- **2026.06.30**: The paper is submitted to arXiv.
 
 <!-- 后续更新按时间倒序追加在此处，参考模板：
 - **202X.XX.XX**: The paper is accepted by XXX Conference/Journal!
